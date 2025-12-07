@@ -509,10 +509,12 @@
 
           let nameHtml = '';
           if (currentMode === 'autodromes') {
+            const encodedCar = encodeURIComponent(entry.car);
+            const searchUrl = `https://www.avito.ru/moskva/avtomobili?cd=1&q=${encodedCar}&radius=0&searchRadius=0`;
             nameHtml = `
                         <div class="col-span-5 flex flex-col">
                             <span class="text-white font-bold truncate">${entry.name}</span>
-                            <a href="https://www.avito.ru/moskva/avtomobili" target="_blank" class="text-xs text-primary hover:underline truncate">${entry.car}</a>
+                            <a href="${searchUrl}" target="_blank" class="text-xs text-primary hover:underline truncate">${entry.car}</a>
                         </div>
                     `;
           } else {
