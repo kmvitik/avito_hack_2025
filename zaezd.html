@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html class="dark" lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Заезды — Картинг</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#00aaff",
+            "background-light": "#f0f2f5",
+            "background-dark": "#0d1117",
+            "card-light": "#ffffff",
+            "card-dark": "#1a212e",
+            "border-light": "#d1d5db",
+            "border-dark": "#2c3a50",
+            "text-light": "#111827",
+            "text-dark": "#e5e7eb",
+            "text-secondary-light": "#6b7280",
+            "text-secondary-dark": "#9ca3af",
+          },
+          fontFamily: {
+            display: ["Roboto", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "1rem",
+          },
+          boxShadow: {
+            'glow': '0 0 15px 2px rgba(0, 170, 255, 0.4)',
+            'glow-sm': '0 0 8px 1px rgba(0, 170, 255, 0.3)',
+          }
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-image: url('background.png');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed
+    }
+
+    .custom-shape {
+      clip-path: polygon(0 0, 100% 0, 100% 85%, 95% 100%, 5% 100%, 0 85%)
+    }
+
+    .custom-button-shape {
+      clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%)
+    }
+
+    .custom-slanted-button {
+      clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+    }
+
+    .custom-bottom-nav {
+      clip-path: polygon(5% 0, 95% 0, 100% 15%, 100% 100%, 0 100%, 0 15%)
+    }
+
+    .custom-table-row::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 2.5%;
+      right: 2.5%;
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(0, 170, 255, 0.3), transparent);
+    }
+
+    .custom-table-row:last-child::after {
+      display: none;
+    }
+
+    .font-mono-led {
+      font-family: 'Courier New', Courier, monospace;
+      letter-spacing: 0.05em;
+    }
+  </style>
+  <style>
+    body {
+      min-height: max(926px, 100dvh);
+    }
+  </style>
+  <style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+
+<body class="bg-background-dark font-display text-text-dark">
+  <div id="screen-home" class="hidden min-h-screen bg-background-dark/80 backdrop-blur-sm pb-28">
+    <div class="container mx-auto max-w-md p-4">
+      <header class="flex justify-between items-center mb-4">
+        <div class="flex items-center space-x-2">
+          <h1 class="text-3xl font-bold text-white">Главная</h1>
+          <img alt="Racing flag icon" class="h-6"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMLEG-Pdpdd9aPlC0DCAfz842joTPnnJs2XiJI6uqto8ORlBR0LoHYQ75ZnuV7Bu3M4n9--BdTK99AjImviajEfvokEdQQlkIyBuofou4zAdpCLzsylC5xLpd0WGnWAN5mx1SS3qROCaywmsfRsji_SSOdC8orwzGLRml28gDOf9ve2O43ISHWNwG1w3RDekKwdnj52-vvlpansN4_lC2hf2_lC9CW2hvc7U2Nvefr1zt_opYOtICKrylL_i2qUHL0H0SieivobHU" />
+        </div>
+        <div class="flex items-center space-x-4">
+          <span class="material-icons text-white text-2xl">notifications</span>
+          <span class="material-icons text-white text-2xl">help_outline</span>
+        </div>
+      </header>
+      <p class="text-sm text-text-secondary-dark mb-4">Недельный заезд • Неделя 12 • до конца: 3 дня</p>
+      <div class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 mb-4 shadow-glow-sm custom-shape">
+        <div class="grid grid-cols-2 gap-y-3 gap-x-6 text-sm">
+          <div class="flex items-center space-x-2">
+            <span class="material-icons text-primary text-xl">monetization_on</span>
+            <span class="text-text-secondary-dark">Монеты:</span>
+            <span class="font-bold text-white">1 240</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <span class="material-icons text-primary text-xl">military_tech</span>
+            <span class="text-text-secondary-dark">Лига:</span>
+            <span class="font-bold text-white">Silver II</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <span class="text-text-secondary-dark">Стрик: <span class="font-bold text-white">3</span></span>
+            <span class="text-xl">🔥</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <span class="material-icons text-primary text-xl">timer</span>
+            <span class="text-text-secondary-dark">Недели:</span>
+            <span class="font-bold text-white">1:32.4</span>
+          </div>
+          <div class="flex items-center space-x-2 col-start-2">
+            <span class="material-icons text-primary text-xl">confirmation_number</span>
+            <span class="text-text-secondary-dark">Билеты:</span>
+            <span class="font-bold text-white">0</span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="flex items-center mb-6 bg-card-dark/50 border border-primary/50 rounded-xl p-1 shadow-glow-sm custom-shape space-x-1">
+        <button id="btn-home-tasks" onclick="switchHomeTab('tasks')"
+          class="flex-1 text-center py-2 bg-primary/20 border border-primary rounded-lg text-primary font-semibold shadow-glow-sm custom-button-shape transition-all duration-300">Задания</button>
+        <button id="btn-home-games" onclick="switchHomeTab('games')"
+          class="flex-1 text-center py-2 text-text-secondary-dark font-semibold custom-button-shape transition-all duration-300">Игры</button>
+      </div>
+      <div class="space-y-4">
+        <div class="flex justify-between items-center">
+          <h2 id="home-section-title" class="text-xl font-bold text-white">Сегодня: 5 заданий</h2>
+          <button
+            class="flex items-center text-xs text-primary border border-primary rounded-full px-3 py-1 shadow-glow-sm">
+            Реролл задания — 40 монет
+            <span class="material-icons text-sm ml-1">refresh</span>
+          </button>
+        </div>
+
+        <!-- Tasks Tab -->
+        <div id="home-tab-tasks" class="space-y-2">
+          <div
+            class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape flex items-center">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+              <span class="material-icons text-primary">search</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold text-white">Найти машину на Авито по описанию</h3>
+              <p class="text-xs text-text-secondary-dark mt-1">Например: Chevrolet Camaro жёлтого цвета</p>
+              <div class="flex text-xs text-text-secondary-dark space-x-4 mt-2">
+                <span>Награда: +25 монет</span>
+                <span>Влияние: до -6с / до +8с</span>
+              </div>
+            </div>
+            <button
+              class="ml-4 text-primary border border-primary px-5 py-1.5 rounded-lg shadow-glow-sm custom-button-shape font-semibold">Старт</button>
+          </div>
+          <div
+            class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape flex items-center">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+              <span class="material-icons text-primary">list_alt</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold text-white">Посмотреть 10 объявлений</h3>
+              <div class="flex text-xs text-text-secondary-dark space-x-4 mt-2">
+                <span>Награда: +25 монет</span>
+                <span>Влияние: до -4с / до +6с</span>
+              </div>
+            </div>
+            <button
+              class="ml-4 text-primary border border-primary px-5 py-1.5 rounded-lg shadow-glow-sm custom-button-shape font-semibold">Старт</button>
+          </div>
+          <div
+            class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape flex items-center opacity-70">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+              <span class="material-icons text-primary">book</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold text-white">Зайти в Авито Журнал</h3>
+              <div class="flex text-xs text-text-secondary-dark space-x-4 mt-2">
+                <span>Награда: +25 монет</span>
+                <span>Влияние: до -2с / до +4с</span>
+              </div>
+            </div>
+            <button
+              class="ml-4 text-text-secondary-dark border border-text-secondary-dark px-5 py-1.5 rounded-lg custom-button-shape font-semibold">Пройдено</button>
+          </div>
+          <div
+            class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape flex items-center">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+              <span class="material-icons text-primary">new_releases</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold text-white">Посмотреть новые авто</h3>
+              <div class="flex text-xs text-text-secondary-dark space-x-4 mt-2">
+                <span>Награда: +25 монет</span>
+                <span>Влияние: до -3с / до +5с</span>
+              </div>
+            </div>
+            <button
+              class="ml-4 text-primary border border-primary px-5 py-1.5 rounded-lg shadow-glow-sm custom-button-shape font-semibold">Старт</button>
+          </div>
+        </div>
+
+        <!-- Games Tab -->
+        <div id="home-tab-games" class="space-y-2 hidden">
+          <div
+            class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape flex items-center">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+              <span class="material-icons text-primary">local_offer</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold text-white">Угадай цену</h3>
+              <p class="text-xs text-text-secondary-dark mt-1">Лучший результат дня: <span class="text-white">-4с</span>
+              </p>
+              <div class="text-xs text-text-secondary-dark mt-1">
+                <span>Награда: <span class="text-white font-bold">+30 монет</span> за первую игру дня</span>
+              </div>
+            </div>
+            <button
+              class="ml-4 text-primary border border-primary px-5 py-1.5 rounded-lg shadow-glow-sm custom-button-shape font-semibold">Играть</button>
+          </div>
+
+          <div
+            class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape flex items-center">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+              <span class="material-icons text-primary">directions_car</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold text-white">Угадай авто по детали</h3>
+              <p class="text-xs text-text-secondary-dark mt-1">Лучший результат дня: <span class="text-white">-2с</span>
+              </p>
+              <div class="text-xs text-text-secondary-dark mt-1">
+                <span>Награда: <span class="text-white font-bold">+30 монет</span> за первую игру дня</span>
+              </div>
+            </div>
+            <button
+              class="ml-4 text-primary border border-primary px-5 py-1.5 rounded-lg shadow-glow-sm custom-button-shape font-semibold">Играть</button>
+          </div>
+
+          <div
+            class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape flex items-center">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+              <span class="material-icons text-primary">description</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold text-white">Угадай авто по описанию</h3>
+              <p class="text-xs text-text-secondary-dark mt-1">Лучший результат дня: <span class="text-white">-3с</span>
+              </p>
+              <div class="text-xs text-text-secondary-dark mt-1">
+                <span>Награда: <span class="text-white font-bold">+30 монет</span> за первую игру дня</span>
+              </div>
+            </div>
+            <button
+              class="ml-4 text-primary border border-primary px-5 py-1.5 rounded-lg shadow-glow-sm custom-button-shape font-semibold">Играть</button>
+          </div>
+
+          <div
+            class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape flex items-center">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+              <span class="material-icons text-primary">sports_score</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold text-white">Гонка</h3>
+              <p class="text-xs text-text-secondary-dark mt-1">Лучший результат дня: <span class="text-white">-5с</span>
+              </p>
+              <div class="text-xs text-text-secondary-dark mt-1">
+                <span>Награда: <span class="text-white font-bold">+30 монет</span> за первую игру дня</span>
+              </div>
+            </div>
+            <button
+              class="ml-4 text-primary border border-primary px-5 py-1.5 rounded-lg shadow-glow-sm custom-button-shape font-semibold">Играть</button>
+          </div>
+
+          <p class="text-xs text-text-secondary-dark text-center mt-2">В зачёт идёт лучший результат дня по каждой игре.
+          </p>
+        </div>
+
+
+        <div class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape">
+          <h3 class="font-bold text-white mb-2">Текущий круг:</h3>
+          <p class="text-sm text-text-secondary-dark">Лучшее время дня: <span class="text-white">1:32.4</span></p>
+          <p class="text-sm text-text-secondary-dark">Вклад игр: <span class="text-white">-8с</span> (лучший результат
+            дня)</p>
+          <p class="text-sm text-text-secondary-dark">Вклад заданий: <span class="text-white">-2с</span> (3/5
+            выполнено)</p>
+        </div>
+        <div class="bg-card-dark/50 border border-primary/50 rounded-xl p-4 shadow-glow-sm custom-shape">
+          <div class="flex justify-between items-center mb-2">
+            <h3 class="text-lg font-bold text-white">Лига: Silver II</h3>
+            <div class="flex items-center space-x-2">
+              <img alt="Racing flag icon" class="h-4"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRAnOBsECjWYXVDzC22Ijs6tY4mGTHf8pPB5kbWDguVXj0FZOn_1TKa76yeBgTxMlFoZXxKipvFgcH9OxGG8z3g3F87tSPz4tZmOJZs0hQKjXFHZLMktBaKv51Pu5meg81dzzIkszN11Ou7s0VUdn-JC04V187b8xY6fJIOoUtHnHC16v3we4yTcq7s_dXwEwIzOuYe7y1Atv7acuPE1KlUa0G5UzCxRwU4R8I28k4ursvD6CW8YUq9WNAk_8s63ZNUoFB9M3hWEo" />
+              <span class="text-sm text-white">Очки недели: <span class="font-bold">320</span></span>
+            </div>
+          </div>
+          <div class="flex justify-between text-xs text-text-secondary-dark mb-1">
+            <span>До повышения: 80</span>
+            <span>400</span>
+          </div>
+          <div class="w-full bg-gray-600 rounded-full h-2.5">
+            <div class="bg-primary h-2.5 rounded-full" style="width: 80%"></div>
+          </div>
+          <p class="text-sm text-text-secondary-dark mt-3">Призы недели зависят от вашей лиги. Высшая лига откроет
+            доступ к более крупным призам и розыгрышам.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="screen-races" class="min-h-screen bg-background-dark/80 backdrop-blur-sm pb-28">
+    <div class="container mx-auto max-w-md p-4">
+      <header class="flex justify-between items-center mb-4 pt-4">
+        <h1 class="text-3xl font-bold text-white">AUTO</h1>
+        <span class="material-icons text-white text-2xl">help_outline</span>
+      </header>
+      <div
+        class="flex items-center mb-6 bg-card-dark/50 border border-primary/50 rounded-xl p-1 shadow-glow-sm custom-shape space-x-1">
+        <button id="mode-karting" onclick="setMode('karting')"
+          class="flex-1 text-center py-2 bg-primary/20 border border-primary rounded-lg text-primary font-semibold shadow-glow-sm custom-slanted-button transition-all duration-300">Картинг</button>
+        <button id="mode-autodromes" onclick="setMode('autodromes')"
+          class="flex-1 text-center py-2 text-text-secondary-dark font-semibold custom-slanted-button transition-all duration-300">Автодромы</button>
+      </div>
+      <div id="tracks-container" class="flex overflow-x-auto space-x-4 mb-6 pb-2 -mx-4 px-4">
+        <!-- Tracks will be loaded here -->
+      </div>
+      <div id="filters-container"
+        class="flex items-center justify-center mb-6 bg-card-dark/50 border border-primary/50 rounded-xl p-1 shadow-glow-sm custom-shape space-x-1">
+        <!-- Filters will be loaded here -->
+      </div>
+      <div class="bg-card-dark/70 border border-primary/50 rounded-xl p-4 shadow-glow-sm mb-6">
+        <div id="user-best-container"
+          class="relative flex items-center justify-between p-3 bg-primary/10 border border-primary/50 rounded-lg mb-3">
+          <!-- User best will be loaded here -->
+        </div>
+        <h3 class="text-lg font-bold text-white mb-3 text-center">ТОП-10 участников</h3>
+        <div id="leaderboard-container" class="space-y-2">
+          <!-- Leaderboard will be loaded here -->
+        </div>
+      </div>
+      <button
+        class="w-full text-center py-3 bg-card-dark/50 border border-primary/50 rounded-lg text-primary font-semibold shadow-glow-sm custom-slanted-button mb-6">Показать
+        ещё результаты</button>
+      <button
+        class="w-full flex items-center justify-center text-center py-4 bg-primary border border-primary/50 rounded-lg text-background-dark font-bold shadow-glow text-lg custom-slanted-button mb-8">
+        <span class="material-icons mr-2">flag</span>
+        Поделиться своим кругом
+      </button>
+      <div id="articles-container" class="flex overflow-x-auto space-x-4 pb-2 -mx-4 px-4">
+        <!-- Articles will be loaded here -->
+      </div>
+    </div>
+  </div>
+  <div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-50">
+    <div
+      class="bg-card-dark/90 backdrop-blur-md border-t border-primary/50 shadow-[0_-5px_20px_rgba(0,170,255,0.2)] custom-bottom-nav flex justify-around items-center pt-3 pb-6"
+      style="padding-bottom: calc(1.5rem + env(safe-area-inset-bottom));">
+      <a id="nav-home"
+        class="flex flex-col items-center text-center text-text-secondary-dark w-1/4 hover:text-primary transition-colors cursor-pointer"
+        onclick="showScreen('home')">
+        <span class="material-icons">home</span>
+        <span class="text-xs font-medium">Главная</span>
+      </a>
+      <div class="h-10 w-px bg-primary/20"></div>
+      <a id="nav-prizes"
+        class="flex flex-col items-center text-center text-text-secondary-dark w-1/4 hover:text-primary transition-colors cursor-pointer"
+        href="#">
+        <span class="material-icons">emoji_events</span>
+        <span class="text-xs font-medium">Призы</span>
+      </a>
+      <div class="h-10 w-px bg-primary/20"></div>
+      <a id="nav-races"
+        class="flex flex-col items-center text-center text-primary w-1/4 hover:text-white transition-colors cursor-pointer"
+        onclick="showScreen('races')">
+        <span class="material-icons">sports_score</span>
+        <span class="text-xs font-medium">Заезды</span>
+      </a>
+    </div>
+  </div>
+
+
+  <script>
+    let allData = {};
+    let currentMode = 'karting';
+    let currentTrackId = 'forza';
+    let currentFilter = 'week';
+
+    function setMode(mode) {
+      currentMode = mode;
+
+      // Update mode buttons
+      const modes = ['karting', 'autodromes'];
+      modes.forEach(m => {
+        const btn = document.getElementById(`mode-${m}`);
+        if (m === mode) {
+          btn.className = 'flex-1 text-center py-2 bg-primary/20 border border-primary rounded-lg text-primary font-semibold shadow-glow-sm custom-slanted-button transition-all duration-300';
+        } else {
+          btn.className = 'flex-1 text-center py-2 text-text-secondary-dark font-semibold custom-slanted-button transition-all duration-300 hover:text-white';
+        }
+      });
+
+      // Set default track and filter for the new mode
+      if (mode === 'karting') {
+        currentTrackId = 'forza';
+        currentFilter = 'week';
+        renderFilters(['week', 'month', 'allTime'], ['Неделя', 'Месяц', 'Всё время']);
+      } else {
+        currentTrackId = 'moscow_raceway';
+        currentFilter = 'priceAll';
+        renderFilters(['price500k', 'price2m', 'priceAll'], ['до 500к', 'до 2млн', 'все']);
+      }
+
+      renderTracks();
+      renderLeaderboard();
+    }
+
+    function renderFilters(ids, labels) {
+      const container = document.getElementById('filters-container');
+      container.innerHTML = '';
+      ids.forEach((id, index) => {
+        const btn = document.createElement('button');
+        btn.id = `filter-${id}`;
+        btn.onclick = () => updateLeaderboard(id);
+        btn.textContent = labels[index];
+        // Initial style for the first item (default)
+        if (index === (currentMode === 'karting' ? 0 : 2)) { // Default 'week' for karting, 'priceAll' for autodromes (index 2)
+          // Actually let's just use currentFilter logic in updateLeaderboard style update
+          // For now just set base classes, updateLeaderboard will be called or we manually set classes
+        }
+        container.appendChild(btn);
+      });
+      // Force update visual state
+      updateLeaderboard(currentFilter);
+    }
+
+    function selectTrack(trackId) {
+      currentTrackId = trackId;
+      renderTracks();
+      renderLeaderboard();
+    }
+
+    function updateLeaderboard(filter) {
+      currentFilter = filter;
+
+      // Update filter buttons styles
+      const container = document.getElementById('filters-container');
+      Array.from(container.children).forEach(btn => {
+        const btnId = btn.id.replace('filter-', '');
+        if (btnId === filter) {
+          btn.className = 'flex-1 text-center py-1.5 bg-primary/20 border border-primary rounded-lg text-primary font-semibold shadow-glow-sm custom-slanted-button text-sm transition-all duration-300';
+        } else {
+          btn.className = 'flex-1 text-center py-1.5 text-text-secondary-dark font-semibold custom-slanted-button text-sm transition-all duration-300 hover:text-white';
+        }
+      });
+
+      renderLeaderboard();
+    }
+
+    function renderTracks() {
+      const tracksContainer = document.getElementById('tracks-container');
+      tracksContainer.innerHTML = '';
+
+      const tracks = allData.trackCategories[currentMode];
+      if (tracks) {
+        tracks.forEach(track => {
+          const isSelected = track.id === currentTrackId;
+          const trackEl = document.createElement('div');
+          trackEl.className = `flex-shrink-0 w-32 h-20 bg-card-dark/70 border ${isSelected ? 'border-primary bg-primary/10 shadow-glow' : 'border-primary/50'} rounded-lg shadow-glow-sm flex flex-col items-center justify-center p-2 cursor-pointer transition-all duration-300 hover:border-primary hover:bg-primary/5`;
+          trackEl.onclick = () => selectTrack(track.id);
+
+          trackEl.innerHTML = `
+                    <img alt="${track.name} track layout" class="h-8 mb-1" src="${track.image}"/>
+                    <span class="text-sm font-semibold text-white">${track.name}</span>
+                `;
+          tracksContainer.appendChild(trackEl);
+        });
+      }
+    }
+
+    function renderLeaderboard() {
+      const leaderboardContainer = document.getElementById('leaderboard-container');
+      leaderboardContainer.innerHTML = ''; // Clear existing
+
+      const trackData = allData.leaderboards[currentTrackId];
+      const data = trackData ? trackData[currentFilter] : [];
+
+      if (data && data.length > 0) {
+        data.forEach(entry => {
+          const entryEl = document.createElement('div');
+          const isUser = entry.isUser;
+          entryEl.className = `relative grid grid-cols-12 items-center text-sm py-1.5 px-2 font-mono-led custom-table-row ${isUser ? 'bg-primary/10 rounded' : ''}`;
+
+          let nameHtml = '';
+          if (currentMode === 'autodromes') {
+            nameHtml = `
+                        <div class="col-span-5 flex flex-col">
+                            <span class="text-white font-bold truncate">${entry.name}</span>
+                            <a href="https://www.avito.ru/moskva/avtomobili" target="_blank" class="text-xs text-primary hover:underline truncate">${entry.car}</a>
+                        </div>
+                    `;
+          } else {
+            nameHtml = `<span class="col-span-5 text-white ${isUser ? 'font-bold' : ''}">${entry.name}</span>`;
+          }
+
+          entryEl.innerHTML = `
+                    <span class="col-span-1 text-text-secondary-dark">${entry.rank}</span>
+                    ${nameHtml}
+                    <span class="col-span-3 text-primary text-right ${isUser ? 'font-bold' : ''}">${entry.time}</span>
+                    <span class="col-span-3 text-text-secondary-dark text-right">${entry.date}</span>
+                `;
+          leaderboardContainer.appendChild(entryEl);
+        });
+      } else {
+        leaderboardContainer.innerHTML = '<div class="text-center text-text-secondary-dark py-4">Нет данных</div>';
+      }
+    }
+
+    function switchHomeTab(tabId) {
+      const tasksTab = document.getElementById('home-tab-tasks');
+      const gamesTab = document.getElementById('home-tab-games');
+      const btnTasks = document.getElementById('btn-home-tasks');
+      const btnGames = document.getElementById('btn-home-games');
+      const sectionTitle = document.getElementById('home-section-title');
+
+      if (tabId === 'tasks') {
+        tasksTab.classList.remove('hidden');
+        gamesTab.classList.add('hidden');
+
+        btnTasks.className = 'flex-1 text-center py-2 bg-primary/20 border border-primary rounded-lg text-primary font-semibold shadow-glow-sm custom-button-shape transition-all duration-300';
+        btnGames.className = 'flex-1 text-center py-2 text-text-secondary-dark font-semibold custom-button-shape transition-all duration-300 hover:text-white';
+
+        sectionTitle.textContent = 'Сегодня: 5 заданий';
+      } else if (tabId === 'games') {
+        tasksTab.classList.add('hidden');
+        gamesTab.classList.remove('hidden');
+
+        btnGames.className = 'flex-1 text-center py-2 bg-primary/20 border border-primary rounded-lg text-primary font-semibold shadow-glow-sm custom-button-shape transition-all duration-300';
+        btnTasks.className = 'flex-1 text-center py-2 text-text-secondary-dark font-semibold custom-button-shape transition-all duration-300 hover:text-white';
+
+        sectionTitle.textContent = 'Игры';
+      }
+    }
+
+    function showScreen(screenId) {
+      const homeScreen = document.getElementById('screen-home');
+      const racesScreen = document.getElementById('screen-races');
+      const navHome = document.getElementById('nav-home');
+      const navRaces = document.getElementById('nav-races');
+
+      if (screenId === 'home') {
+        homeScreen.classList.remove('hidden');
+        racesScreen.classList.add('hidden');
+
+        navHome.classList.remove('text-text-secondary-dark');
+        navHome.classList.add('text-primary');
+
+        navRaces.classList.remove('text-primary');
+        navRaces.classList.add('text-text-secondary-dark');
+      } else if (screenId === 'races') {
+        homeScreen.classList.add('hidden');
+        racesScreen.classList.remove('hidden');
+
+        navRaces.classList.remove('text-text-secondary-dark');
+        navRaces.classList.add('text-primary');
+
+        navHome.classList.remove('text-primary');
+        navHome.classList.add('text-text-secondary-dark');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      fetch('data.json')
+        .then(response => response.json())
+        .then(data => {
+          allData = data;
+
+          // Render User Best
+          const userBestContainer = document.getElementById('user-best-container');
+          if (data.userBest) {
+            userBestContainer.innerHTML = `
+                        <span class="font-semibold font-mono-led text-white">Ты</span>
+                        <span class="font-bold text-lg font-mono-led text-primary">${data.userBest.time}</span>
+                        <span class="text-sm font-mono-led text-text-secondary-dark">${data.userBest.date}</span>
+                        <button class="text-white">
+                            <span class="material-icons">more_horiz</span>
+                        </button>
+                    `;
+          }
+
+          // Initial Setup
+          setMode('karting'); // This initializes tracks, filters, and leaderboard
+
+          // Default screen
+          showScreen('home');
+
+          // Render Articles
+          const articlesContainer = document.getElementById('articles-container');
+          data.articles.forEach(article => {
+            const articleEl = document.createElement('div');
+            articleEl.className = 'flex-shrink-0 w-64 bg-card-dark/70 border border-primary/50 rounded-lg shadow-glow-sm overflow-hidden';
+            articleEl.innerHTML = `
+                        <img alt="${article.title}" class="w-full h-32 object-cover" src="${article.image}"/>
+                        <div class="p-3">
+                            <p class="text-sm font-semibold text-white">${article.title}</p>
+                        </div>
+                    `;
+            articlesContainer.appendChild(articleEl);
+          });
+        })
+        .catch(error => console.error('Error loading data:', error));
+    });
+  </script>
+</body>
+
+</html>

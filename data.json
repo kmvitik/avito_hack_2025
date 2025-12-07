@@ -1,0 +1,462 @@
+{
+    "userBest": {
+        "time": "1:32.412",
+        "date": "12.12.2025"
+    },
+    "trackCategories": {
+        "karting": [
+            {
+                "id": "forza",
+                "name": "Forza Karting",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBQPro6ycLRNg0i2kPMB_voEhGSX8F4hbu7xDP3ONAPrnRNvEjevy0XCclczSc6_EfNOf3vIZlTYqOkFcyGat-BTdzjJPAzTe_aQw2E0bZcBCM2apzMeqo-RaU44GTPhnUTKEdv5KOl9knCbnf3B8mAFcS7nOltw7i_HIoY0jfSzXGTdZNgjqbtj0Qn5h66dkQ5LMXiO3n3Ody7J0LHyUQPrkyLlpY3WXlzVBvp_82Hkc5rjkcFfKG9fKBOis-jVJfwQw5eu2QvS8k"
+            },
+            {
+                "id": "lemans",
+                "name": "LeMans Karting",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBdqlXQvEheM2BQ_nFtvnwBJaLD3pOPK-LOJEl3BWrftvKSC7A4r1-N7DwgndTiGZ2t-ZDZtS80fzWSDHMJaqG8xNEDer6gS3Q0uFE9StD17p0zDV0Gpri0g7djfShAHHgug24g4QzO-Akt_-Jl-4UBZYHg7SkaFQi7Rj26cQiyarcFmfxuHtI619-7RgzrQxl1ZBiWqVJ_5IZmYrmwfhobM3TZxvXEWyMarxN3d19tz99NwSUAZgnwcRcNX4xGe4dU5-isjRy7JkQ"
+            },
+            {
+                "id": "pride",
+                "name": "PRIDE Karting",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAYZRJPrvcdgFVhsr4EaLGxP-BJ9yHNYjiJzUY7BNSHET04modFwz0Tv7ybSNpHugU2IPtsWkN58suxdOk0K4aN8eOApX0tRW3ok8s5Ym2EMZO0AxFLB0-FVvoKnVTN440olR_lj99NpfBY_rWDunIB9Lct6srU-AlhCQRU-tE5WIJ3c2MX94SPz9sKGOW4kXMNYuQZG5WR1Lmi7ac_XdHf8kIExSVNKtKuzW7-w1KKvnRG-Sepd4Fd8Ggkx7nyx_nv_or92w0Yg2Y"
+            },
+            {
+                "id": "daytona",
+                "name": "Daytona Club",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDfWMrPL80Z1lfMBR1M1-kTuyb9bHGH0R2i6dd79ond1-Q2DX-8smeouVSQ84dEqsuH1z-mosdi78F8oMtcg0jWdWbdt3A6SDZFi8f82w9GdUie1ctcOS0RQCdKWO5evLcjdwwvBaGg2Ko4qiB_fCCIYPG4K9_StiBZWrqmxDWMguAEiFxaozAm1eyd0DvKQ5uCQXMTic8RFMHj1lV8nvXo7nfB4bvcXGaQaoZppO_GIbp2p_Gk7ailJNTfNHkYbxiG_R-fCWc8yg8"
+            }
+        ],
+        "autodromes": [
+            {
+                "id": "moscow_raceway",
+                "name": "Moscow Raceway",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBwQq5512ISNWTQYtmcQdHc9em7nM_LAPL__A6WsA581FU___242EbCEFkYTpVEWU3FxvC5Mox6uMHVAr_ohqIY9ZMLfhQ7YSwN98n2TA9MoAMxnJN4DHxLXmMFOMLGvkElVdcOq-nJl3N9P5n4lSvdevAwAtQpuwVtqG7-yfGpyx6W1hXtKJJZfQmhtVs7cFjXEDeR0zAmvt-be8GbE_e6Ze78wxYvSradEZNGK9Pi0fR9g8MrQ4w1v-wrKPC2xl6pHJgtZLwoLEE"
+            },
+            {
+                "id": "sochi_autodrom",
+                "name": "Sochi Autodrom",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAvlpAihxC_tU3yzVltWGtmYbaQoz5kTjoeyjwCVrhe7F5TwTKO1rOHE0vIin9CPl20gD_UYdXWc4pOnaIGZ7mkbAK0wWhBEGlBcgmzYMx4fhANxJ3cmBjt5ASKwYBljlenHbEEsDN_RsYfz8wsfH20R5Y6uT_-YFNOzUAPRAkmpIARDWxZSlU5OsRsANWAwV87t8UFJbYHe9IWBZ0JvSXInyXo1y8D79M5mekDrtcLsG60Scx9YFo7-yCb3ZmHFcim84jcUSZ9vP8"
+            },
+            {
+                "id": "igora_drive",
+                "name": "Igora Drive",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuALFdPr5-h0uZiIfBcRPz2aE0WinjTUHiEvZovnsRymoSvydYcGaBN-IHdLQiHrkVAZ92gj7h-b_YKOk4xq_4Crh-ngAZh-51egpOSYN-yWy8BNVwLawLsyI1IPghJmx9UGnQk2-cFW1M7iYHQKBQQtd_3GBDVduewL0iVow0fyNfTd06P_UR6BfXd_yB605NvKXHlsNh_GtGMZt9imfdPLpc_QK1PLT7V7dVysCYg5_FvtUFPOA-FONxp00olE8-7BJO-6SQEzyJc"
+            }
+        ]
+    },
+    "leaderboards": {
+        "forza": {
+            "week": [
+                {
+                    "rank": 1,
+                    "name": "ForzaKing",
+                    "time": "29.876",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "RacerX",
+                    "time": "30.112",
+                    "date": "11.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "GhostDriver",
+                    "time": "30.543",
+                    "date": "09.12"
+                },
+                {
+                    "rank": 4,
+                    "name": "Ты",
+                    "time": "32.412",
+                    "date": "12.12",
+                    "isUser": true
+                },
+                {
+                    "rank": 5,
+                    "name": "SpeedDemon",
+                    "time": "33.001",
+                    "date": "12.12"
+                }
+            ],
+            "month": [
+                {
+                    "rank": 1,
+                    "name": "ProRacer",
+                    "time": "28.500",
+                    "date": "01.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "ForzaKing",
+                    "time": "29.876",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "KartMaster",
+                    "time": "29.900",
+                    "date": "05.12"
+                },
+                {
+                    "rank": 4,
+                    "name": "RacerX",
+                    "time": "30.112",
+                    "date": "11.12"
+                },
+                {
+                    "rank": 5,
+                    "name": "GhostDriver",
+                    "time": "30.543",
+                    "date": "09.12"
+                }
+            ],
+            "allTime": [
+                {
+                    "rank": 1,
+                    "name": "Legend",
+                    "time": "25.000",
+                    "date": "01.01"
+                },
+                {
+                    "rank": 2,
+                    "name": "TheStig",
+                    "time": "26.123",
+                    "date": "15.05"
+                },
+                {
+                    "rank": 3,
+                    "name": "ProRacer",
+                    "time": "28.500",
+                    "date": "01.12"
+                },
+                {
+                    "rank": 4,
+                    "name": "ForzaKing",
+                    "time": "29.876",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 5,
+                    "name": "KartMaster",
+                    "time": "29.900",
+                    "date": "05.12"
+                }
+            ]
+        },
+        "lemans": {
+            "week": [
+                {
+                    "rank": 1,
+                    "name": "LeMansChamp",
+                    "time": "45.123",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "Speedy",
+                    "time": "46.234",
+                    "date": "11.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "Ты",
+                    "time": "47.567",
+                    "date": "12.12",
+                    "isUser": true
+                },
+                {
+                    "rank": 4,
+                    "name": "SlowPoke",
+                    "time": "50.000",
+                    "date": "09.12"
+                }
+            ],
+            "month": [
+                {
+                    "rank": 1,
+                    "name": "LeMansChamp",
+                    "time": "45.123",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "Speedy",
+                    "time": "46.234",
+                    "date": "11.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "OldTimer",
+                    "time": "46.500",
+                    "date": "01.12"
+                },
+                {
+                    "rank": 4,
+                    "name": "Ты",
+                    "time": "47.567",
+                    "date": "12.12",
+                    "isUser": true
+                }
+            ],
+            "allTime": [
+                {
+                    "rank": 1,
+                    "name": "LeMansLegend",
+                    "time": "40.000",
+                    "date": "2020"
+                },
+                {
+                    "rank": 2,
+                    "name": "LeMansChamp",
+                    "time": "45.123",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "Speedy",
+                    "time": "46.234",
+                    "date": "11.12"
+                }
+            ]
+        },
+        "pride": {
+            "week": [
+                {
+                    "rank": 1,
+                    "name": "PrideWinner",
+                    "time": "55.555",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "LionHeart",
+                    "time": "56.666",
+                    "date": "11.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "Ты",
+                    "time": "58.888",
+                    "date": "12.12",
+                    "isUser": true
+                }
+            ],
+            "month": [
+                {
+                    "rank": 1,
+                    "name": "PrideWinner",
+                    "time": "55.555",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "LionHeart",
+                    "time": "56.666",
+                    "date": "11.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "Ты",
+                    "time": "58.888",
+                    "date": "12.12",
+                    "isUser": true
+                }
+            ],
+            "allTime": [
+                {
+                    "rank": 1,
+                    "name": "PrideKing",
+                    "time": "50.000",
+                    "date": "2021"
+                },
+                {
+                    "rank": 2,
+                    "name": "PrideWinner",
+                    "time": "55.555",
+                    "date": "10.12"
+                }
+            ]
+        },
+        "daytona": {
+            "week": [
+                {
+                    "rank": 1,
+                    "name": "DaytonaFlyer",
+                    "time": "1:10.123",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "BeachBoy",
+                    "time": "1:12.345",
+                    "date": "11.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "Ты",
+                    "time": "1:15.678",
+                    "date": "12.12",
+                    "isUser": true
+                }
+            ],
+            "month": [
+                {
+                    "rank": 1,
+                    "name": "DaytonaFlyer",
+                    "time": "1:10.123",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "BeachBoy",
+                    "time": "1:12.345",
+                    "date": "11.12"
+                },
+                {
+                    "rank": 3,
+                    "name": "Ты",
+                    "time": "1:15.678",
+                    "date": "12.12",
+                    "isUser": true
+                }
+            ],
+            "allTime": [
+                {
+                    "rank": 1,
+                    "name": "DaytonaLegend",
+                    "time": "1:05.000",
+                    "date": "2019"
+                },
+                {
+                    "rank": 2,
+                    "name": "DaytonaFlyer",
+                    "time": "1:10.123",
+                    "date": "10.12"
+                }
+            ]
+        },
+        "moscow_raceway": {
+            "price500k": [
+                {
+                    "rank": 1,
+                    "name": "Ivan",
+                    "car": "Lada Granta Sport",
+                    "time": "2:10.123",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "Petr",
+                    "car": "Kalina NFR",
+                    "time": "2:12.345",
+                    "date": "11.12"
+                }
+            ],
+            "price2m": [
+                {
+                    "rank": 1,
+                    "name": "Alex",
+                    "car": "Subaru BRZ",
+                    "time": "2:05.123",
+                    "date": "10.12"
+                },
+                {
+                    "rank": 2,
+                    "name": "Dmitry",
+                    "car": "Mazda MX-5",
+                    "time": "2:06.345",
+                    "date": "11.12"
+                }
+            ],
+            "priceAll": [
+                {
+                    "rank": 1,
+                    "name": "Stig",
+                    "car": "Porsche 911 GT3",
+                    "time": "1:45.000",
+                    "date": "2023"
+                },
+                {
+                    "rank": 2,
+                    "name": "Max",
+                    "car": "BMW M4",
+                    "time": "1:50.123",
+                    "date": "10.12"
+                }
+            ]
+        },
+        "sochi_autodrom": {
+            "price500k": [
+                {
+                    "rank": 1,
+                    "name": "VazLover",
+                    "car": "Lada Vesta Sport",
+                    "time": "2:40.123",
+                    "date": "10.12"
+                }
+            ],
+            "price2m": [
+                {
+                    "rank": 1,
+                    "name": "JDM_Fan",
+                    "car": "Toyota GT86",
+                    "time": "2:35.123",
+                    "date": "10.12"
+                }
+            ],
+            "priceAll": [
+                {
+                    "rank": 1,
+                    "name": "Pro",
+                    "car": "Mercedes AMG GT",
+                    "time": "2:15.000",
+                    "date": "2023"
+                }
+            ]
+        },
+        "igora_drive": {
+            "price500k": [
+                {
+                    "rank": 1,
+                    "name": "RallyBoy",
+                    "car": "Ford Fiesta ST",
+                    "time": "2:20.123",
+                    "date": "10.12"
+                }
+            ],
+            "price2m": [
+                {
+                    "rank": 1,
+                    "name": "Drifter",
+                    "car": "Nissan Silvia",
+                    "time": "2:15.123",
+                    "date": "10.12"
+                }
+            ],
+            "priceAll": [
+                {
+                    "rank": 1,
+                    "name": "RichGuy",
+                    "car": "Ferrari 488",
+                    "time": "1:55.000",
+                    "date": "2023"
+                }
+            ]
+        }
+    },
+    "articles": [
+        {
+            "title": "Машины для трека до 1 000 000 ₽",
+            "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBwQq5512ISNWTQYtmcQdHc9em7nM_LAPL__A6WsA581FU___242EbCEFkYTpVEWU3FxvC5Mox6uMHVAr_ohqIY9ZMLfhQ7YSwN98n2TA9MoAMxnJN4DHxLXmMFOMLGvkElVdcOq-nJl3N9P5n4lSvdevAwAtQpuwVtqG7-yfGpyx6W1hXtKJJZfQmhtVs7cFjXEDeR0zAmvt-be8GbE_e6Ze78wxYvSradEZNGK9Pi0fR9g8MrQ4w1v-wrKPC2xl6pHJgtZLwoLEE"
+        },
+        {
+            "title": "Лучшие хэтчбеки для автоспорта",
+            "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAvlpAihxC_tU3yzVltWGtmYbaQoz5kTjoeyjwCVrhe7F5TwTKO1rOHE0vIin9CPl20gD_UYdXWc4pOnaIGZ7mkbAK0wWhBEGlBcgmzYMx4fhANxJ3cmBjt5ASKwYBljlenHbEEsDN_RsYfz8wsfH20R5Y6uT_-YFNOzUAPRAkmpIARDWxZSlU5OsRsANWAwV87t8UFJbYHe9IWBZ0JvSXInyXo1y8D79M5mekDrtcLsG60Scx9YFo7-yCb3ZmHFcim84jcUSZ9vP8"
+        },
+        {
+            "title": "Задний привод для удовольствия",
+            "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuALFdPr5-h0uZiIfBcRPz2aE0WinjTUHiEvZovnsRymoSvydYcGaBN-IHdLQiHrkVAZ92gj7h-b_YKOk4xq_4Crh-ngAZh-51egpOSYN-yWy8BNVwLawLsyI1IPghJmx9UGnQk2-cFW1M7iYHQKBQQtd_3GBDVduewL0iVow0fyNfTd06P_UR6BfXd_yB605NvKXHlsNh_GtGMZt9imfdPLpc_QK1PLT7V7dVysCYg5_FvtUFPOA-FONxp00olE8-7BJO-6SQEzyJc"
+        }
+    ]
+}
