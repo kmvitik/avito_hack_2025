@@ -368,6 +368,21 @@
       </div>
     </div>
   </div>
+  <div id="screen-prizes" class="hidden min-h-screen bg-background-dark/80 backdrop-blur-sm pb-28">
+    <div class="container mx-auto max-w-md p-4">
+      <header class="flex justify-between items-center mb-4 pt-4">
+        <h1 class="text-3xl font-bold text-white">Призы</h1>
+        <div class="flex items-center space-x-2">
+          <span class="text-sm text-text-secondary-dark">Лига: <span class="text-white font-bold">Silver</span></span>
+          <span class="material-icons text-white text-2xl">help_outline</span>
+        </div>
+      </header>
+
+      <div id="prizes-container" class="space-y-6">
+        <!-- Prizes will be loaded here -->
+      </div>
+    </div>
+  </div>
   <div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-50">
     <div
       class="bg-card-dark/90 backdrop-blur-md border-t border-primary/50 shadow-[0_-5px_20px_rgba(0,170,255,0.2)] custom-bottom-nav flex justify-around items-center pt-3 pb-6"
@@ -381,7 +396,7 @@
       <div class="h-10 w-px bg-primary/20"></div>
       <a id="nav-prizes"
         class="flex flex-col items-center text-center text-text-secondary-dark w-1/4 hover:text-primary transition-colors cursor-pointer"
-        href="#">
+        onclick="showScreen('prizes')">
         <span class="material-icons">emoji_events</span>
         <span class="text-xs font-medium">Призы</span>
       </a>
@@ -473,6 +488,73 @@
       renderLeaderboard();
     }
 
+    function renderPrizes() {
+      const container = document.getElementById('prizes-container');
+      if (!container) return;
+      container.innerHTML = '';
+
+      const prizes = allData.prizes;
+      if (!prizes) return;
+
+      const userLeague = 'silver';
+      const leagueOrder = { 'bronze': 1, 'silver': 2, 'gold': 3, 'platinum': 4 };
+      const userLeagueRank = leagueOrder[userLeague];
+
+      // Group prizes by league
+      const prizesByLeague = {};
+      prizes.forEach(p => {
+        if (!prizesByLeague[p.league]) prizesByLeague[p.league] = [];
+        prizesByLeague[p.league].push(p);
+      });
+
+      // Order of display
+      const displayOrder = ['bronze', 'silver', 'gold', 'platinum'];
+
+      displayOrder.forEach(league => {
+        const leaguePrizes = prizesByLeague[league];
+        if (!leaguePrizes || leaguePrizes.length === 0) return;
+
+        const isLocked = leagueOrder[league] > userLeagueRank;
+
+        const groupEl = document.createElement('div');
+        groupEl.className = 'mb-6';
+
+        const lockIcon = isLocked ? '<span class="material-icons text-base ml-2">lock</span>' : '';
+        const titleClass = isLocked ? 'text-text-secondary-dark' : 'text-white';
+
+        let html = `<h2 class="text-xl font-bold ${titleClass} mb-3 flex items-center uppercase tracking-wider">${league} ${lockIcon}</h2>`;
+        html += `<div class="space-y-3">`;
+
+        leaguePrizes.forEach(prize => {
+          const opacity = isLocked ? 'opacity-60' : 'opacity-100';
+          const btnClass = isLocked
+            ? 'bg-card-dark border border-border-dark text-text-secondary-dark cursor-not-allowed'
+            : 'bg-primary/20 border border-primary text-primary shadow-glow-sm hover:bg-primary/30';
+          const btnText = isLocked ? 'Закрыто' : 'Купить';
+
+          html += `
+                <div class="bg-card-dark/50 border border-primary/30 rounded-xl p-4 shadow-glow-sm custom-shape flex flex-col ${opacity}">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="font-bold text-white text-lg leading-tight">${prize.name}</h3>
+                        <div class="flex items-center text-primary font-bold whitespace-nowrap ml-3">
+                            <span class="material-icons text-sm mr-1">monetization_on</span>
+                            ${prize.coins}
+                        </div>
+                    </div>
+                    <p class="text-sm text-text-secondary-dark mb-4 flex-grow">${prize.description}</p>
+                    <div class="flex justify-end">
+                        <button class="px-6 py-2 rounded-lg text-sm font-semibold custom-button-shape transition-colors ${btnClass}" ${isLocked ? 'disabled' : ''}>${btnText}</button>
+                    </div>
+                </div>
+            `;
+        });
+
+        html += `</div>`;
+        groupEl.innerHTML = html;
+        container.appendChild(groupEl);
+      });
+    }
+
     function renderTracks() {
       const tracksContainer = document.getElementById('tracks-container');
       tracksContainer.innerHTML = '';
@@ -561,30 +643,26 @@
     }
 
     function showScreen(screenId) {
-      const homeScreen = document.getElementById('screen-home');
-      const racesScreen = document.getElementById('screen-races');
-      const navHome = document.getElementById('nav-home');
-      const navRaces = document.getElementById('nav-races');
+      const screens = ['home', 'races', 'prizes'];
 
-      if (screenId === 'home') {
-        homeScreen.classList.remove('hidden');
-        racesScreen.classList.add('hidden');
+      screens.forEach(s => {
+        const screenEl = document.getElementById(`screen-${s}`);
+        const navEl = document.getElementById(`nav-${s}`);
 
-        navHome.classList.remove('text-text-secondary-dark');
-        navHome.classList.add('text-primary');
-
-        navRaces.classList.remove('text-primary');
-        navRaces.classList.add('text-text-secondary-dark');
-      } else if (screenId === 'races') {
-        homeScreen.classList.add('hidden');
-        racesScreen.classList.remove('hidden');
-
-        navRaces.classList.remove('text-text-secondary-dark');
-        navRaces.classList.add('text-primary');
-
-        navHome.classList.remove('text-primary');
-        navHome.classList.add('text-text-secondary-dark');
-      }
+        if (s === screenId) {
+          if (screenEl) screenEl.classList.remove('hidden');
+          if (navEl) {
+            navEl.classList.remove('text-text-secondary-dark');
+            navEl.classList.add('text-primary');
+          }
+        } else {
+          if (screenEl) screenEl.classList.add('hidden');
+          if (navEl) {
+            navEl.classList.remove('text-primary');
+            navEl.classList.add('text-text-secondary-dark');
+          }
+        }
+      });
     }
 
     document.addEventListener('DOMContentLoaded', () => {
@@ -608,6 +686,7 @@
 
           // Initial Setup
           setMode('karting'); // This initializes tracks, filters, and leaderboard
+          renderPrizes();
 
           // Default screen
           showScreen('home');

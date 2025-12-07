@@ -458,6 +458,212 @@
             "title": "Задний привод для удовольствия",
             "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuALFdPr5-h0uZiIfBcRPz2aE0WinjTUHiEvZovnsRymoSvydYcGaBN-IHdLQiHrkVAZ92gj7h-b_YKOk4xq_4Crh-ngAZh-51egpOSYN-yWy8BNVwLawLsyI1IPghJmx9UGnQk2-cFW1M7iYHQKBQQtd_3GBDVduewL0iVow0fyNfTd06P_UR6BfXd_yB605NvKXHlsNh_GtGMZt9imfdPLpc_QK1PLT7V7dVysCYg5_FvtUFPOA-FONxp00olE8-7BJO-6SQEzyJc"
         }
+    ],
+    "prizes": [
+        {
+            "id": "bronze_raffle_ticket_car",
+            "league": "bronze",
+            "name": "Билет в розыгрыш автомобиля",
+            "description": "1 билет в ежемесячный розыгрыш автомобиля среди всех участников.",
+            "type": "raffle_ticket",
+            "coins": 50,
+            "isRaffle": true,
+            "details": {
+                "bundleSize": 1
+            }
+        },
+        {
+            "id": "bronze_autoteka_discount_10",
+            "league": "bronze",
+            "name": "Скидка 10% на отчёт Автотеки",
+            "description": "Купон на 10% скидку при покупке одного отчёта Авито Автотека.",
+            "type": "autoteka_discount",
+            "coins": 120,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 10,
+                "reportsCount": 1
+            }
+        },
+        {
+            "id": "bronze_promo_discount_10",
+            "league": "bronze",
+            "name": "Скидка 10% на продвижение объявления",
+            "description": "Скидка 10% на платное продвижение одного объявления в Авито Авто.",
+            "type": "promo_discount",
+            "coins": 100,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 10,
+                "listingsCount": 1
+            }
+        },
+        {
+            "id": "silver_raffle_ticket_car_3pack",
+            "league": "silver",
+            "name": "Набор из 3 билетов в розыгрыш автомобиля",
+            "description": "3 билета в розыгрыш автомобиля по сниженной цене.",
+            "type": "raffle_ticket",
+            "coins": 120,
+            "isRaffle": true,
+            "details": {
+                "bundleSize": 3
+            }
+        },
+        {
+            "id": "silver_autoteka_discount_20",
+            "league": "silver",
+            "name": "Скидка 20% на отчёт Автотеки",
+            "description": "Купон на 20% скидку на один отчёт Авито Автотека.",
+            "type": "autoteka_discount",
+            "coins": 220,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 20,
+                "reportsCount": 1
+            }
+        },
+        {
+            "id": "silver_promo_discount_20",
+            "league": "silver",
+            "name": "Скидка 20% на продвижение объявления",
+            "description": "Скидка 20% на продвижение одного объявления в Авито Авто.",
+            "type": "promo_discount",
+            "coins": 200,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 20,
+                "listingsCount": 1
+            }
+        },
+        {
+            "id": "silver_osago_discount_5",
+            "league": "silver",
+            "name": "Скидка 5% на полис ОСАГО",
+            "description": "Купон на 5% скидку при оформлении ОСАГО у партнёра.",
+            "type": "osago_discount",
+            "coins": 250,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 5
+            }
+        },
+        {
+            "id": "gold_autoteka_free_1",
+            "league": "gold",
+            "name": "1 бесплатный отчёт Автотеки",
+            "description": "Полностью бесплатный отчёт Авито Автотека.",
+            "type": "autoteka_discount",
+            "coins": 400,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 100,
+                "reportsCount": 1
+            }
+        },
+        {
+            "id": "gold_karting_coupon_lemans_20",
+            "league": "gold",
+            "name": "Купон в Le Mans Karting (-20%)",
+            "description": "Купон на 1 заезд в Le Mans Karting в Москве со скидкой 20%. Не более одного купона на аккаунт.",
+            "type": "karting_coupon",
+            "coins": 450,
+            "isRaffle": false,
+            "details": {
+                "kartingName": "Le Mans Karting",
+                "discountPercent": 20,
+                "sessionsCount": 1,
+                "maxPerAccount": 1
+            }
+        },
+        {
+            "id": "gold_osago_discount_10",
+            "league": "gold",
+            "name": "Скидка 10% на полис ОСАГО",
+            "description": "Купон на 10% скидку при оформлении ОСАГО у партнёра.",
+            "type": "osago_discount",
+            "coins": 380,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 10
+            }
+        },
+        {
+            "id": "gold_raffle_ticket_car_5pack",
+            "league": "gold",
+            "name": "Набор из 5 билетов в розыгрыш автомобиля",
+            "description": "5 билетов в розыгрыш автомобиля по ещё более выгодной цене.",
+            "type": "raffle_ticket",
+            "coins": 180,
+            "isRaffle": true,
+            "details": {
+                "bundleSize": 5
+            }
+        },
+        {
+            "id": "platinum_autoteka_free_3",
+            "league": "platinum",
+            "name": "3 бесплатных отчёта Автотеки",
+            "description": "Пакет из трёх полностью бесплатных отчётов Авито Автотека.",
+            "type": "autoteka_discount",
+            "coins": 900,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 100,
+                "reportsCount": 3
+            }
+        },
+        {
+            "id": "platinum_karting_free_lemans",
+            "league": "platinum",
+            "name": "Бесплатный заезд в Le Mans Karting",
+            "description": "1 бесплатный заезд в Le Mans Karting в Москве. Не более одного приза на аккаунт.",
+            "type": "karting_coupon",
+            "coins": 700,
+            "isRaffle": false,
+            "details": {
+                "kartingName": "Le Mans Karting",
+                "discountPercent": 100,
+                "sessionsCount": 1,
+                "maxPerAccount": 1
+            }
+        },
+        {
+            "id": "platinum_free_listing_auto",
+            "league": "platinum",
+            "name": "Бесплатное размещение объявления в Авито Авто",
+            "description": "Полностью бесплатное размещение одного объявления в разделе Авто.",
+            "type": "free_listing",
+            "coins": 800,
+            "isRaffle": false,
+            "details": {
+                "category": "avito_auto",
+                "listingsCount": 1
+            }
+        },
+        {
+            "id": "platinum_osago_discount_15",
+            "league": "platinum",
+            "name": "Скидка 15% на полис ОСАГО",
+            "description": "Максимальная скидка 15% на оформление ОСАГО у партнёра.",
+            "type": "osago_discount",
+            "coins": 500,
+            "isRaffle": false,
+            "details": {
+                "discountPercent": 15
+            }
+        },
+        {
+            "id": "platinum_raffle_ticket_car_10pack",
+            "league": "platinum",
+            "name": "Набор из 10 билетов в розыгрыш автомобиля",
+            "description": "10 билетов в розыгрыш автомобиля по максимально выгодной цене.",
+            "type": "raffle_ticket",
+            "coins": 300,
+            "isRaffle": true,
+            "details": {
+                "bundleSize": 10
+            }
+        }
     ]
-    
 }
